@@ -1,2 +1,5 @@
 ### IntelliJ IDEA ###
 out/
+
+### Datos locales del plugin de Discord ###
+.idea/discord.xml
