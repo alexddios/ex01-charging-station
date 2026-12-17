@@ -74,3 +74,7 @@ Arquitectura **MVP**: `Main` crea modelo, vista y presentador y los conecta.
 | `view/Catalogo.java`, `Imagenes.java` | Qué imagen corresponde a cada id y su carga |
 
 Los dibujos pueden ir un poco por detrás de los hilos (un coche tarda en entrar y salir), pero los números siempre son los del modelo.
+
+## Licencia
+
+Código bajo licencia [MIT](LICENSE) © 2026 Álex De Dios.
